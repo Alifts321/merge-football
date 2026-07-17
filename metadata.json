@@ -1,0 +1,6 @@
+{
+  "name": "Merge Football: Ultimate Legends",
+  "description": "Drop and merge footballs, unlock legendary players, complete missions, and conquer the leaderboard in the ultimate soccer merge physics puzzle game!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
